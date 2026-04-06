@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cheonyu.cheonyu_app",
+      "sha256_cert_fingerprints": [
+        "2E:2D:98:27:D2:E6:FE:E6:78:02:9F:EB:D3:31:AF:1F:07:E6:BF:03:55:0A:D8:0A:1F:62:0D:76:7B:81:7B:B6"
+      ]
+    }
+  }
+]
