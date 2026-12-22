@@ -78,7 +78,7 @@ footer {border-top:1px solid var(--line);padding-top:1rem;margin-top:2.5rem}
   <ul>
     <li>회원 식별, 가입과 로그인, 계정 보호</li>
     <li>개인·커플·모임 캘린더와 앨범 기록, 함께 쓰는 사람과의 공유, 기기 간 동기화</li>
-    <li>회원이 고른 커플·모임에 개인 일정을 보여 주기, 회원이 만든 구독 주소로 다른 캘린더 앱에 일정 보내기</li>
+    <li>회원이 고른 커플·모임에 개인 일정을 보여 주기, 회원이 만든 구독 주소로 다른 캘린더 앱에 본인 개인 캘린더의 일정만 보내기</li>
     <li>함께 쓰는 사람이 일정을 확인했는지(읽음 표시)와 누가 일정을 바꿨는지(변경 기록) 보여 주기</li>
     <li>기념일 계산, 일정·기념일·상대 활동 알림 발송</li>
     <li>신고 처리, 차단한 회원의 콘텐츠와 알림 가리기</li>
@@ -96,7 +96,7 @@ footer {border-top:1px solid var(--line);padding-top:1rem;margin-top:2.5rem}
     <li>전자 파일은 복구할 수 없는 방법으로 지우고, 백업에 남은 정보는 백업 주기(최대 30일) 안에 함께 지워집니다.</li>
   </ul>
   <h2>4. 제3자 제공</h2>
-  <p>운영자는 회원의 개인정보를 외부에 제공하지 않습니다. 다만 서비스의 성격상 회원이 연결한 상대와 같은 모임의 멤버에게는 닉네임, 프로필 사진, 내 색상, 생일(커플 상대에게만), 공유한 일정과 앨범, 메모, 댓글과 사진, 활동과 변경 기록, 일정을 확인한 시각, 모임 일정 응답과 일정 투표가 보입니다. 개인 일정은 회원이 "내 일정 공개"를 켠 커플·모임의 멤버에게만 고른 범위(시간만 또는 제목까지)로 보이고, 장소와 메모는 보이지 않습니다. 캘린더 구독 주소를 만들면 그 주소를 아는 사람이나 앱이 회원이 볼 수 있는 일정을 읽을 수 있으니 주소를 남에게 알리지 마세요. 주소는 앱에서 언제든 새로 바꾸거나 끌 수 있습니다. 누가 누구를 신고하거나 차단했는지는 상대에게 알리지 않습니다. 일정을 공유하거나 장소를 지도 앱에서 열면 그 글은 회원이 고른 앱으로 전달됩니다. 법령에 근거한 수사기관의 요청이 있으면 그 범위 안에서 제공할 수 있습니다.</p>
+  <p>운영자는 회원의 개인정보를 외부에 제공하지 않습니다. 다만 서비스의 성격상 회원이 연결한 상대와 같은 모임의 멤버에게는 닉네임, 프로필 사진, 내 색상, 생일(커플 상대에게만), 공유한 일정과 앨범, 메모, 댓글과 사진, 활동과 변경 기록, 일정을 확인한 시각, 모임 일정 응답과 일정 투표가 보입니다. 개인 일정은 회원이 "내 일정 공개"를 켠 커플·모임의 멤버에게만 고른 범위(시간만 또는 제목까지)로 보이고, 장소와 메모는 보이지 않습니다. 캘린더 구독 주소를 아는 사람이나 앱은 회원 본인의 개인 캘린더에 있는 일정만 읽을 수 있습니다. 커플·모임 일정은 본인이 작성했어도 포함되지 않습니다. 구독 주소는 남에게 알리지 마세요. 앱에서 언제든 주소를 바꾸거나 구독을 끌 수 있지만 외부 캘린더에 이미 복사된 일정은 남을 수 있습니다. 누가 누구를 신고하거나 차단했는지는 상대에게 알리지 않습니다. 일정을 공유하거나 장소를 지도 앱에서 열면 그 글은 회원이 고른 앱으로 전달됩니다. 법령에 근거한 수사기관의 요청이 있으면 그 범위 안에서 제공할 수 있습니다.</p>
   <h2>5. 처리 위탁과 국외 이전</h2>
   <p>서비스를 운영하기 위해 다음 업무를 맡깁니다.</p>
   <ul>
@@ -173,7 +173,7 @@ footer {border-top:1px solid var(--line);padding-top:1rem;margin-top:2.5rem}
   <ul>
     <li>Identifying members, sign-up and sign-in, keeping accounts safe</li>
     <li>Recording personal, couple and group calendars and albums, sharing with the people you use them with and syncing devices</li>
-    <li>Showing your personal events to the couple or groups you choose, and sending events to other calendar apps through a subscription address you make</li>
+    <li>Showing your personal events to the couple or groups you choose, and sending only events from your own personal calendar to other calendar apps through a subscription address you create</li>
     <li>Showing whether the people you share with have seen an event (read receipts) and who changed it (change history)</li>
     <li>Counting anniversaries and sending event, anniversary and partner activity notifications</li>
     <li>Handling reports, and hiding content and alerts from members you blocked</li>
@@ -191,7 +191,7 @@ footer {border-top:1px solid var(--line);padding-top:1rem;margin-top:2.5rem}
     <li>Files are erased so they cannot be recovered, and copies in backups disappear within the backup cycle (up to 30 days).</li>
   </ul>
   <h2>4. Sharing</h2>
-  <p>We do not give personal information to others. By the nature of the service, your linked partner and the members of your groups see your nickname, profile photo, color, birthday (your partner only), shared events and albums, memos, comments and photos, activity and change history, when you opened an event, your answers to group events and event polls. Your personal events are shown only to the members of the couple or groups where you turn on "Share my events", at the level you choose (time only or with titles), and never with places or notes. Anyone or any app that knows your calendar subscription address can read the events you can see, so keep it to yourself. You can replace or turn off the address in the app at any time. Nobody is told who reported or blocked them. When you share an event or open a place in a map app, that text goes to the app you choose. We may provide information to investigators only as far as the law requires.</p>
+  <p>We do not give personal information to others. By the nature of the service, your linked partner and the members of your groups see your nickname, profile photo, color, birthday (your partner only), shared events and albums, memos, comments and photos, activity and change history, when you opened an event, your answers to group events and event polls. Your personal events are shown only to the members of the couple or groups where you turn on "Share my events", at the level you choose (time only or with titles), and never with places or notes. Anyone or any app with your calendar subscription address can read only events from your own personal calendar. Couple and group events are excluded, even those you created. Keep the address private. You can replace or disable it in the app at any time. Events already copied to another calendar may remain there. Nobody is told who reported or blocked them. When you share an event or open a place in a map app, that text goes to the app you choose. We may provide information to investigators only as far as the law requires.</p>
   <h2>5. Processors and transfers abroad</h2>
   <p>These tasks are entrusted to others:</p>
   <ul>
